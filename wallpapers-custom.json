@@ -54,6 +54,14 @@
         "contest": "🏁 Best Winter/Christmas Wallpaper"
     },
     {
+        "id": 126,
+        "name": "Deltarune (Garden of Hopes and Dreams)",
+        "description": "Jarona!",
+        "url": "wallpapers/custom/Deltarune_Garden_of_Hopes_and_Dreams_.tendies",
+        "preview": "previews/custom/gifs/Deltarune_Garden_of_Hopes_and_Dreams_.gif",
+        "authors": "squair.dev"
+    },
+    {
         "id": 125,
         "name": "Graduation Album",
         "description": "I made Graduation!  But my version. Supports Gyro and Depth effect.",
